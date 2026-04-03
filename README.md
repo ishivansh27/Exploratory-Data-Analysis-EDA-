@@ -42,3 +42,7 @@ python eda.py
 * Add ML models
 * Build interactive dashboard
 * Use larger datasets
+
+* NOTE:
+  FOR DATA FILES DOWNLOAD FROM :
+  https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020?resource=download
